@@ -38,6 +38,7 @@ a{color:#2159a8}
 .join li p{margin:8px 0 18px;max-width:44ch}
 [data-test=bekliyor] .open,[data-test=acik] .soon{display:none}
 .join li .soon{margin:0;font-weight:800;background:#eef0f7;border-radius:14px;padding:12px 16px}
+.join li .warn{background:var(--yellow);border-radius:14px;padding:12px 16px}.warn b{display:block;font-weight:900}
 .stay{margin-top:48px;background:var(--navy);color:#fff;border-radius:24px;padding:28px}
 .stay h3{color:var(--yellow);font-size:28px}.stay p{margin-top:10px;max-width:66ch}
 
